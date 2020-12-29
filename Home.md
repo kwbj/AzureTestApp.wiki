@@ -1,2 +1,2 @@
 Welcome to the AzureTestApp wiki!
-new line
+new line 1
